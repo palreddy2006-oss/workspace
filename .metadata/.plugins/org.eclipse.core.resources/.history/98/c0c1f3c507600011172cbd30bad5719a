@@ -1,0 +1,19 @@
+package dynamic_read;
+import java.util.Scanner;
+
+public class Dyanmic_Read {
+	Scanner scanchey = new Scanner(System.in);
+	System.out.println("Enter your name");
+	String name = scanchey.next();
+	System.out.println("Enter your age");
+	int age = scanchey.nextInt();
+	System.out.println("Enter your number");
+	long number = scanchey.nextLong();
+	System.out.println("Enter your email");
+	String name = scanchey.next();
+	System.out.println("name"+name);
+	System.out.println("age"+age);
+	System.out.println("number"+number);
+	System.out.println("email"+email);
+
+}

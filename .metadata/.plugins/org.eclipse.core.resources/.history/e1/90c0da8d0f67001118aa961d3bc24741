@@ -1,0 +1,42 @@
+package method;
+
+public class Assignment_2 {
+	public static int Sum(int number) {
+		int lastDigit = 0; 
+		int sum = 0;
+		while(number != 0 ) {
+			lastDigit = number % 10;
+			number  = number / 10;
+			sum = sum + lastDigit;
+		}
+		return sum;
+	}
+	public static int Product(int number) {
+		int lastDigit = 0;
+		int product = 1;
+		while(number != 0) {
+			lastDigit = number % 10;
+			number = number / 10;
+			product = product * lastDigit;
+			
+		}
+		return product;
+	}
+	public static boolean Equal( int v) {
+		int v1 = Sum(v);
+		int v2 = Product(v);
+		if( v == v2) {
+			return true;
+		}
+		else {
+			return false;
+		}
+
+	
+	}
+	public static void main(String[] args) {
+		int equal = Equal(1234);
+		System.out.println(equal);
+	}
+
+}

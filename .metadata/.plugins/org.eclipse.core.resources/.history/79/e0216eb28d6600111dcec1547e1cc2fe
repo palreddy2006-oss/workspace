@@ -1,0 +1,11 @@
+package user;
+import fitness.gym;
+public class Member {
+	public static void main(String[] args) {
+		gym.announceClass();
+		gym obj = new gym();
+		obj.announceClass();
+		obj.startWorkou();
+	}
+
+}

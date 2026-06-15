@@ -1,0 +1,30 @@
+package number_problems;
+
+import java.util.Scanner;
+
+public class Harshad_Number_1_To_100 {
+	public static void main(String[] arsgs) {
+		Scanner sc = new Scanner(System.in);
+		System.out.println("enter a number");
+		int number = sc.nextInt();
+		int originalNumber = number;
+		int sum = 0;
+		int Print = 0;
+		while (number != 0) {
+			int LastDigit = number % 10;
+			sum = sum + LastDigit;
+			number = number / 10;
+
+		}
+		System.out.println(sum);
+
+		for (int i = sum; i <= 100; i++) {
+			Print =originalNumber % 1;
+			if (Print == 0) {
+				System.out.print(Print);
+
+			}
+		}
+	}
+
+}

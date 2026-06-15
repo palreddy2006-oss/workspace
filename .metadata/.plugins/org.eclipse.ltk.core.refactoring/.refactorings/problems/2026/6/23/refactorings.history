@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;Problems_Loops.pilindrom&apos; to &apos;Palindrom&apos;&#x0D;&#x0A;- Original project: &apos;problems&apos;&#x0D;&#x0A;- Original element: &apos;Problems_Loops.pilindrom&apos;&#x0D;&#x0A;- Renamed element: &apos;Problems_Loops.Palindrom&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;pilindrom&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;Problems_Loops{pilindrom.java[pilindrom" matchStrategy="1" name="Palindrom" qualified="false" references="true" similarDeclarations="false" stamp="1780725205661" textual="false" version="1.0"/>
+</session>

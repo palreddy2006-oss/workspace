@@ -1,0 +1,43 @@
+package number_problems;
+
+import java.util.Scanner;
+
+public class Step_number {
+	public static void main(String[] args) {
+	Scanner sc = new Scanner(System.in);
+	System.out.println("enter any number");
+	int number = sc.nextInt();
+	 int count = 0;
+	 int originalNumber = 0;
+	 int Subtraction = 0;
+	 int FirstNumber = 0;
+	 int multiple = 0;
+	while(number != 0) {
+		number = number / 10;
+		count++;
+	}
+		multiple = count - 1;
+		System.out.println("count"+count);
+		int multiple2 = (int) Math.pow(10, multiple);
+		
+		for (int i = 1 ; i<= 100; i++) {
+		FirstNumber = originalNumber / multiple2;//firstnumber vachidhi
+		originalNumber = originalNumber % multiple2;
+		Subtraction = multiple - FirstNumber;
+		}
+		System.out.println("multiple2-->"+multiple2);
+		
+		System.out.println("Firstnumber-->"+FirstNumber);
+	
+	if(Subtraction == 0) 
+		System.out.println("it is a step number");
+		
+	else 
+		System.out.println("it is a step number");
+	
+	
+	
+	
+	sc.close();	
+	}
+	}

@@ -1,0 +1,12 @@
+package fitness;
+
+public class gym {
+
+	public static void announceClass() {
+		System.out.println("Zumba session starts in 5 minutes! (Static)");
+	}
+
+	public void startWorkout() {
+		System.out.println("Workout started on a treadmill. (Non-Static)");
+	}
+}

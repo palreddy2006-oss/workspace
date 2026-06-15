@@ -1,0 +1,27 @@
+package method;
+
+public class Magic_Number {
+	public static int adding(int number) {
+		while (number != 0) {
+			int sum = 0;
+			if (number > 9) {
+				int lastDigit = number % 10;
+
+				sum = sum + lastDigit;
+				number = number / 10;
+			}
+			sum = number;
+
+		}
+
+		System.out.println(number);
+
+		return number;
+	}
+
+	public static void main(String[] args) {
+		int v1 = adding(1234);
+		System.out.println(v1);
+	}
+
+}

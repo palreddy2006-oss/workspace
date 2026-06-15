@@ -1,0 +1,25 @@
+package number_problems;
+import java.util.Scanner;
+
+public class Harshad_Number_1_To_100 {
+	public static void main(String[] args) {
+		System.out.println("Harshad numbers from 1 to 100:");
+		Scanner sc = new Scanner(System.in);
+		int originalnumber = sc.nextInt();
+		
+		for (int i = originalnumber; i <= 100; i++) {
+			int number = i;
+			int sum = 0;
+
+			while (number != 0) {
+				int lastDigit = number % 10;
+				sum = sum + lastDigit;
+				number = number / 10;
+			}
+
+			if (originalnumber % sum == 0) {
+				System.out.print(i + " ");
+			}
+		}
+	}
+}
