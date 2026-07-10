@@ -2,4 +2,9 @@
 <qualifiedTypeNameHistroy>
     <fullyQualifiedTypeName name="java.lang.System"/>
     <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="importstatment.liberyItem"/>
+    <fullyQualifiedTypeName name="importstatment.digitalResource"/>
+    <fullyQualifiedTypeName name="importstatment.Book"/>
+    <fullyQualifiedTypeName name="importstatment.Magzine"/>
+    <fullyQualifiedTypeName name="java.util.Arrays"/>
 </qualifiedTypeNameHistroy>
